@@ -55,5 +55,6 @@
 | 43 | The Kingdom of the Borrowed Moon | Archived | Unverified | Unverified |
 | 44 | The Commonwealth of Forgotten Names | Archived | Unverified | Unverified |
 | 45 | The Republic of the Last Boss | Archived | Unverified | Unverified |
+| 46 | The Republic of Left-Handedness | Archived | Unverified | Unverified |
 
 For each confirmed implementation, link the repository, commit or pull request, and the test outcome. Existing Wacky2/Wacky3 implementations may be linked separately once validated.
