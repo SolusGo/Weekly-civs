@@ -59,5 +59,6 @@
 | 47 | The Republic of Empty Seats | Archived | Unverified | Unverified |
 | 48 | The Mycelial Federation | Archived | Unverified | Unverified |
 | 49 | The Principality of Miniature Things | Archived | Unverified | Unverified |
+| 50 | The Republic of the Last Coin | Archived | Unverified | Unverified |
 
 For each confirmed implementation, link the repository, commit or pull request, and the test outcome. Existing Wacky2/Wacky3 implementations may be linked separately once validated.
