@@ -61,5 +61,6 @@
 | 49 | The Principality of Miniature Things | Archived | Unverified | Unverified |
 | 50 | The Republic of the Last Coin | Archived | Unverified | Unverified |
 | 51 | The Embassy of Inanimate Objects | Archived | Unverified | Unverified |
+| 52 | The Republic of the Unfinished Bridge | Archived | Unverified | Unverified |
 
 For each confirmed implementation, link the repository, commit or pull request, and the test outcome. Existing Wacky2/Wacky3 implementations may be linked separately once validated.

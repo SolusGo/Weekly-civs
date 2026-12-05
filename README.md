@@ -1,6 +1,6 @@
 # 🎲 Weekly Civs — The Civilization V Surprise Encyclopedia
 
-**51 Daily Surprise Civilization concepts**, archived for Sid Meier's **Civilization V: Brave New World + Community Patch v151**. This is a *design library*, not an installable mod pack.
+**52 Daily Surprise Civilization concepts**, archived for Sid Meier's **Civilization V: Brave New World + Community Patch v151**. This is a *design library*, not an installable mod pack.
 
 Every civ has one Markdown entry with its known numerical mechanics, unique components, and Codex implementation cautions. Human-only by default: `Playable=1`, `AIPlayable=0`.
 
@@ -59,6 +59,7 @@ Every civ has one Markdown entry with its known numerical mechanics, unique comp
 | 49 | [The Principality of Miniature Things](Civilizations/049-the-principality-of-miniature-things.md) | Miniature craftsmanship and efficient infrastructure | Science / Culture |
 | 50 | [The Republic of the Last Coin](Civilizations/050-the-republic-of-the-last-coin.md) | Treasury reserves and fiscal austerity | Diplomacy / Production |
 | 51 | [The Embassy of Inanimate Objects](Civilizations/051-the-embassy-of-inanimate-objects.md) | Object ambassadors and city-state alliances | Diplomacy / Culture |
+| 52 | [The Republic of the Unfinished Bridge](Civilizations/052-the-republic-of-the-unfinished-bridge.md) | River engineering and unfinished bridges | Production / Domination |
 
 ## Other files
 - [Implementation Status](IMPLEMENTATION_STATUS.md) — tracked separately from concept design.
@@ -66,7 +67,7 @@ Every civ has one Markdown entry with its known numerical mechanics, unique comp
 - [Civilization Template](TEMPLATE.md) — structure for the next surprise.
 
 ## Archival integrity
-Entries 1–18 are reconstructed from retained design specifications, **not verbatim copies of the original long-form drafts**. Entries 19–51 are based on full designs from the chat, condensed for convenient reference. Missing original details are marked rather than invented.
+Entries 1–18 are reconstructed from retained design specifications, **not verbatim copies of the original long-form drafts**. Entries 19–52 are based on full designs from the chat, condensed for convenient reference. Missing original details are marked rather than invented.
 
 ## Implementation conventions
 - Target **Community Patch v151**, not mandatory full Vox Populi.
@@ -75,4 +76,4 @@ Entries 1–18 are reconstructed from retained design specifications, **not verb
 - Lua bonuses must be idempotent and save-safe; clean up on capture, unit upgrades, and reload.
 - Do not mark a design implemented without verified mod files and tests.
 
-Initial archive: **11 November 2026**. Updated through **5 December 2026**.
+Initial archive: **11 November 2026**. Updated through **6 December 2026**.
