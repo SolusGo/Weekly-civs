@@ -1,6 +1,6 @@
 # 🎲 Weekly Civs — The Civilization V Surprise Encyclopedia
 
-**54 Daily Surprise Civilization concepts**, archived for Sid Meier's **Civilization V: Brave New World + Community Patch v151**. This is a *design library*, not an installable mod pack.
+**56 Daily Surprise Civilization concepts**, archived for Sid Meier's **Civilization V: Brave New World + Community Patch v151**. This is a *design library*, not an installable mod pack.
 
 Every civ has one Markdown entry with its known numerical mechanics, unique components, and Codex implementation cautions. Human-only by default: `Playable=1`, `AIPlayable=0`.
 
@@ -63,13 +63,16 @@ Every civ has one Markdown entry with its known numerical mechanics, unique comp
 | 53 | [The Order of the Silent Telescope](Civilizations/053-the-order-of-the-silent-telescope.md) | Astronomy and coordinated observatories | Science / Culture |
 | 54 | [The Republic of Echoes](Civilizations/054-the-republic-of-echoes.md) | Acoustic fantasy and terrain warfare | Domination / Culture |
 
+| 55 | [The Sovereignty of the Second Chance](Civilizations/055-the-sovereignty-of-the-second-chance.md) | Veteran recovery | Domination / Growth |
+| 56 | [The Kingdom of the Paper Sea](Civilizations/056-the-kingdom-of-the-paper-sea.md) | Origami maritime fantasy | Culture / Diplomacy |
+
 ## Other files
 - [Implementation Status](IMPLEMENTATION_STATUS.md) — tracked separately from concept design.
 - [Balance Notes](BALANCE_NOTES.md) — known areas needing verification.
 - [Civilization Template](TEMPLATE.md) — structure for the next surprise.
 
 ## Archival integrity
-Entries 1–18 are reconstructed from retained design specifications, **not verbatim copies of the original long-form drafts**. Entries 19–54 are based on full designs from the chat, condensed for convenient reference. Missing original details are marked rather than invented.
+Entries 1–18 are reconstructed from retained design specifications, **not verbatim copies of the original long-form drafts**. Entries 19–56 are based on full designs from the chat, condensed for convenient reference. Missing original details are marked rather than invented.
 
 ## Implementation conventions
 - Target **Community Patch v151**, not mandatory full Vox Populi.
@@ -78,4 +81,4 @@ Entries 1–18 are reconstructed from retained design specifications, **not verb
 - Lua bonuses must be idempotent and save-safe; clean up on capture, unit upgrades, and reload.
 - Do not mark a design implemented without verified mod files and tests.
 
-Initial archive: **11 November 2026**. Updated through **8 December 2026**.
+Initial archive: **11 November 2026**. Updated through **10 December 2026**.

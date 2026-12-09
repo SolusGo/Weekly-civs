@@ -64,5 +64,7 @@
 | 52 | The Republic of the Unfinished Bridge | Archived | Unverified | Unverified |
 | 53 | The Order of the Silent Telescope | Archived | Unverified | Unverified |
 | 54 | The Republic of Echoes | Archived | Unverified | Unverified |
+| 55 | The Sovereignty of the Second Chance | Archived | Unverified | Unverified |
+| 56 | The Kingdom of the Paper Sea | Archived | Unverified | Unverified |
 
 For each confirmed implementation, link the repository, commit or pull request, and the test outcome. Existing Wacky2/Wacky3 implementations may be linked separately once validated.
