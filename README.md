@@ -1,6 +1,6 @@
 # 🎲 Weekly Civs — The Civilization V Surprise Encyclopedia
 
-**59 Daily Surprise Civilization concepts**, archived for Sid Meier's **Civilization V: Brave New World + Community Patch v151**. This is a *design library*, not an installable mod pack.
+**60 Daily Surprise Civilization concepts**, archived for Sid Meier's **Civilization V: Brave New World + Community Patch v151**. This is a *design library*, not an installable mod pack.
 
 Every civ has one Markdown entry with its known numerical mechanics, unique components, and Codex implementation cautions. Human-only by default: `Playable=1`, `AIPlayable=0`.
 
@@ -72,6 +72,8 @@ Every civ has one Markdown entry with its known numerical mechanics, unique comp
 
 | 59 | [The Republic of the Invisible Ink](Civilizations/059-the-republic-of-the-invisible-ink.md) | Classified infrastructure and espionage bureaucracy | Culture / Defensive Domination |
 
+| 60 | [The Parliament of Migrating Mountains](Civilizations/060-the-parliament-of-migrating-mountains.md) | Geological fantasy and worked hill Mines | Production / Science / Defense |
+
 ## Other files
 - [Implementation Status](IMPLEMENTATION_STATUS.md) — tracked separately from concept design.
 - [Balance Notes](BALANCE_NOTES.md) — known areas needing verification.
@@ -87,4 +89,4 @@ Entries 1–18 are reconstructed from retained design specifications, **not verb
 - Lua bonuses must be idempotent and save-safe; clean up on capture, unit upgrades, and reload.
 - Do not mark a design implemented without verified mod files and tests.
 
-Initial archive: **11 November 2026**. Updated through **21 December 2026**.
+Initial archive: **11 November 2026**. Updated through **22 December 2026**.
