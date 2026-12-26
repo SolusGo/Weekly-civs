@@ -1,6 +1,6 @@
 # 🎲 Weekly Civs — The Civilization V Surprise Encyclopedia
 
-**61 Daily Surprise Civilization concepts**, archived for Sid Meier's **Civilization V: Brave New World + Community Patch v151**. This is a *design library*, not an installable mod pack.
+**62 Daily Surprise Civilization concepts**, archived for Sid Meier's **Civilization V: Brave New World + Community Patch v151**. This is a *design library*, not an installable mod pack.
 
 Every civ has one Markdown entry with its known numerical mechanics, unique components, and Codex implementation cautions. Human-only by default: `Playable=1`, `AIPlayable=0`.
 
@@ -76,6 +76,8 @@ Every civ has one Markdown entry with its known numerical mechanics, unique comp
 
 | 61 | [The League of Misassigned Professionals](Civilizations/061-the-league-of-misassigned-professionals.md) | Absurd job assignments and specialist diversity | Culture / Diplomacy |
 
+| 62 | [The Binary Commonwealth](Civilizations/062-the-binary-commonwealth.md) | Digital redundancy and paired city populations | Science / Production |
+
 ## Other files
 - [Implementation Status](IMPLEMENTATION_STATUS.md) — tracked separately from concept design.
 - [Balance Notes](BALANCE_NOTES.md) — known areas needing verification.
@@ -91,4 +93,4 @@ Entries 1–18 are reconstructed from retained design specifications, **not verb
 - Lua bonuses must be idempotent and save-safe; clean up on capture, unit upgrades, and reload.
 - Do not mark a design implemented without verified mod files and tests.
 
-Initial archive: **11 November 2026**. Updated through **26 December 2026**.
+Initial archive: **11 November 2026**. Updated through **27 December 2026**.
