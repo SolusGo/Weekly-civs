@@ -79,4 +79,6 @@
 
 | 62 | The Binary Commonwealth | Archived | Unverified | Unverified |
 
+| 63 | The Republic of the Final Bid | Archived | Unverified | Unverified |
+
 For each confirmed implementation, link the repository, commit or pull request, and the test outcome. Existing Wacky2/Wacky3 implementations may be linked separately once validated.
