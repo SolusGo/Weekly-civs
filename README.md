@@ -1,6 +1,6 @@
 # 🎲 Weekly Civs — The Civilization V Surprise Encyclopedia
 
-**64 Daily Surprise Civilization concepts**, archived for Sid Meier's **Civilization V: Brave New World + Community Patch v151**. This is a *design library*, not an installable mod pack.
+**65 Daily Surprise Civilization concepts**, archived for Sid Meier's **Civilization V: Brave New World + Community Patch v151**. This is a *design library*, not an installable mod pack.
 
 Every civ has one Markdown entry with its known numerical mechanics, unique components, and Codex implementation cautions. Human-only by default: `Playable=1`, `AIPlayable=0`.
 
@@ -82,6 +82,8 @@ Every civ has one Markdown entry with its known numerical mechanics, unique comp
 
 | 64 | [The Concord of a Thousand Tongues](Civilizations/064-the-concord-of-a-thousand-tongues.md) | Multilingual crossroads and religious pluralism | Culture / Science |
 
+| 65 | [The Bowerbird Court](Civilizations/065-the-bowerbird-court.md) | Bowerbird collections and luxury diversity | Culture / Diplomacy |
+
 ## Other files
 - [Implementation Status](IMPLEMENTATION_STATUS.md) — tracked separately from concept design.
 - [Balance Notes](BALANCE_NOTES.md) — known areas needing verification.
@@ -97,4 +99,4 @@ Entries 1–18 are reconstructed from retained design specifications, **not verb
 - Lua bonuses must be idempotent and save-safe; clean up on capture, unit upgrades, and reload.
 - Do not mark a design implemented without verified mod files and tests.
 
-Initial archive: **11 November 2026**. Updated through **29 December 2026**.
+Initial archive: **11 November 2026**. Updated through **30 December 2026**.
