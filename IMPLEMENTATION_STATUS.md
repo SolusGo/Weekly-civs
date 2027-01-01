@@ -89,4 +89,6 @@
 
 | 67 | The Union of the Unfinished Symphony | Archived | Unverified | Unverified |
 
+| 68 | The Republic of Pending Appeals | Archived | Unverified | Unverified |
+
 For each confirmed implementation, link the repository, commit or pull request, and the test outcome. Existing Wacky2/Wacky3 implementations may be linked separately once validated.

@@ -1,6 +1,6 @@
 # 🎲 Weekly Civs — The Civilization V Surprise Encyclopedia
 
-**67 Daily Surprise Civilization concepts**, archived for Sid Meier's **Civilization V: Brave New World + Community Patch v151**. This is a *design library*, not an installable mod pack.
+**68 Daily Surprise Civilization concepts**, archived for Sid Meier's **Civilization V: Brave New World + Community Patch v151**. This is a *design library*, not an installable mod pack.
 
 Every civ has one Markdown entry with its known numerical mechanics, unique components, and Codex implementation cautions. Human-only by default: `Playable=1`, `AIPlayable=0`.
 
@@ -88,6 +88,8 @@ Every civ has one Markdown entry with its known numerical mechanics, unique comp
 
 | 67 | [The Union of the Unfinished Symphony](Civilizations/067-the-union-of-the-unfinished-symphony.md) | Musical fantasy and distributed Great Works of Music | Culture / Diplomacy |
 
+| 68 | [The Republic of Pending Appeals](Civilizations/068-the-republic-of-pending-appeals.md) | Legal bureaucracy and integration of foreign-founded cities | Domination / Culture |
+
 ## Other files
 - [Implementation Status](IMPLEMENTATION_STATUS.md) — tracked separately from concept design.
 - [Balance Notes](BALANCE_NOTES.md) — known areas needing verification.
@@ -103,4 +105,4 @@ Entries 1–18 are reconstructed from retained design specifications, **not verb
 - Lua bonuses must be idempotent and save-safe; clean up on capture, unit upgrades, and reload.
 - Do not mark a design implemented without verified mod files and tests.
 
-Initial archive: **11 November 2026**. Updated through **1 January 2027**.
+Initial archive: **11 November 2026**. Updated through **2 January 2027**.
